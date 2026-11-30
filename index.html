@@ -97,11 +97,11 @@ var CATS=[['food','🍔','খাবার'],['rick','🛺','রিকশা'],['
 var Q={rick:[20,30,40,50,60],cng:[40,50,60,80,100],tempo:[20,30,40,50],metro:[20,30,40,50,60],bus:[10,20,30,40,50],food:[50,100,150,200,300]},DQ=[50,100,200,300,500];
 var EM=['🛒','🎁','📚','🎬','☕','🐾','🧴','👕','✈️','🔧','🎓','💡'];
 var PC=['#d85a30','#1d9e75','#ba7517','#7f77dd','#d4537e','#378add','#639922','#888780'];
-var DEF={e:[],last:null,lc:{},sel:'rick',cc:[],bud:{},mb:0};
+var DEF={e:[],last:null,lc:{},sel:'rick',cc:[],bud:{},mb:0,tomb:[]};
 var S=Object.assign({},DEF);
 try{var r0=localStorage.getItem('hisab1');if(r0)S=Object.assign({},DEF,JSON.parse(r0))}catch(x){}
 var SEED={"e":[{"id":1793651021646,"c":"food","a":565,"t":1793651021646,"d":null},{"id":1793651122792,"c":"rick","a":380,"t":1793651122792,"d":null},{"id":1793651128052,"c":"cng","a":80,"t":1793651128052,"d":null},{"id":1793651136176,"c":"tempo","a":40,"t":1793651136176,"d":null},{"id":1793651148925,"c":"metro","a":300,"t":1793651148925,"d":null},{"id":1793651160518,"c":"net","a":525,"t":1793651160518,"d":null},{"id":1793651172927,"c":"rech","a":200,"t":1793651172927,"d":null},{"id":1793651180240,"c":"dan","a":300,"t":1793651180240,"d":null},{"id":1793651199510,"c":"med","a":110,"t":1793651199510,"d":null},{"id":1793707569184,"c":"rick","a":50,"t":1793707569184,"d":null},{"id":1793707769958,"c":"food","a":150,"t":1793707769958,"d":null},{"id":1793729275550,"c":"rick","a":50,"t":1793729275550,"d":null},{"id":1793729295760,"c":"rick","a":70,"t":1793729295760,"d":null},{"id":1793729304676,"c":"food","a":260,"t":1793729304676,"d":null},{"id":1793729316517,"c":"food","a":100,"t":1793729316517,"d":null},{"id":1793729326979,"c":"tempo","a":20,"t":1793729326979,"d":null},{"id":1793729338650,"c":"rick","a":30,"t":1793729338650,"d":null},{"id":1793994194815,"c":"rick","a":20,"t":1793994194815,"d":null},{"id":1793994198094,"c":"food","a":150,"t":1793994198094,"d":null},{"id":1793994202507,"c":"rick","a":50,"t":1793994202507,"d":null},{"id":1793994213960,"c":"med","a":1200,"t":1793994213960,"d":null},{"id":1794062479500,"c":"metro","a":200,"t":1794062479500,"d":null},{"id":1794121867310,"c":"bike","a":130,"t":1794121867310,"d":null},{"id":1794121884040,"c":"rick","a":80,"t":1794121884040,"d":null},{"id":1794121902174,"c":"rick","a":80,"t":1794121902174,"d":null},{"id":1794121914878,"c":"bike","a":220,"t":1794121914878,"d":null},{"id":1794121916889,"c":"rick","a":50,"t":1794121916889,"d":null},{"id":1794121926812,"c":"rick","a":150,"t":1794121926812,"d":null},{"id":1794121942342,"c":"rick","a":30,"t":1794121942342,"d":null},{"id":1794121947066,"c":"rick","a":80,"t":1794121947066,"d":null},{"id":1794121952847,"c":"rick","a":60,"t":1794121952847,"d":null},{"id":1794121963893,"c":"food","a":120,"t":1794121963893,"d":null},{"id":1794121974256,"c":"cng","a":80,"t":1794121974256,"d":null},{"id":1794121979531,"c":"rick","a":60,"t":1794121979531,"d":null},{"id":1794122047369,"c":"rick","a":60,"t":1794122047369,"d":null},{"id":1794122054585,"c":"food","a":100,"t":1794122054585,"d":null},{"id":1794122064146,"c":"rick","a":60,"t":1794122064146,"d":null},{"id":1794159603239,"c":"food","a":180,"t":1794159603239,"d":null},{"id":1794159617095,"c":"bike","a":130,"t":1794159617095,"d":null},{"id":1794159663610,"c":"food","a":30,"t":1794159663610,"d":null},{"id":1794159674283,"c":"bus","a":40,"t":1794159674283,"d":null},{"id":1794211395757,"c":"fam","a":4000,"t":1794211395757,"d":null},{"id":1794310393446,"c":"food","a":255,"t":1794310393446,"d":null},{"id":1794475979925,"c":"rick","a":580,"t":1794475979925,"d":null},{"id":1794475984925,"c":"food","a":1315,"t":1794475984925,"d":null},{"id":1794475990360,"c":"tempo","a":60,"t":1794475990360,"d":null},{"id":1794475998242,"c":"cng","a":40,"t":1794475998242,"d":null},{"id":1794571246320,"c":"med","a":160,"t":1794571246320,"d":null},{"id":1794658634098,"c":"rick","a":20,"t":1794658634098,"d":null},{"id":1794733654742,"c":"med","a":40,"t":1794733654742,"d":null},{"id":1794830465310,"c":"metro","a":200,"t":1794830465310,"d":null},{"id":1794830474353,"c":"med","a":50,"t":1794830474353,"d":null},{"id":1794963391639,"c":"food","a":600,"t":1794963391639,"d":null},{"id":1794963506355,"c":"cng","a":40,"t":1794963506355,"d":null},{"id":1794963561532,"c":"rick","a":200,"t":1794963561532,"d":null},{"id":1794963568315,"c":"food","a":200,"t":1794963568315,"d":null},{"id":1795020966305,"c":"rick","a":230,"t":1795020966305,"d":null},{"id":1795020979291,"c":"food","a":375,"t":1795020979291,"d":null},{"id":1795020989938,"c":"food","a":25,"t":1795020989938,"d":null},{"id":1795115120694,"c":"rick","a":110,"t":1795115120694,"d":null},{"id":1795115127435,"c":"food","a":200,"t":1795115127435,"d":null},{"id":1795115136514,"c":"tempo","a":20,"t":1795115136514,"d":null},{"id":1795115226454,"c":"rick","a":40,"t":1795115226454,"d":null},{"id":1795626355961,"c":"food","a":700,"t":1795626355961,"d":null},{"id":1795626366242,"c":"rick","a":200,"t":1795626366242,"d":null},{"id":1795626368671,"c":"tempo","a":100,"t":1795626368671,"d":null},{"id":1795626371484,"c":"cng","a":100,"t":1795626371484,"d":null},{"id":1795753380591,"c":"salon","a":200,"t":1795753380591,"d":null},{"id":1795753386329,"c":"food","a":150,"t":1795753386329,"d":null}],"cc":[["c1794159651845","🛒","উবার"]]};
-function save(){try{localStorage.setItem('hisab1',JSON.stringify(S))}catch(x){}}
+function save(){try{localStorage.setItem('hisab1',JSON.stringify(S))}catch(x){}pushCloud()}
 (function seedOnce(){
  var done=false;try{done=!!localStorage.getItem('hisab_seed1')}catch(x){}
  if(done)return;
@@ -148,7 +148,7 @@ function edit(id){sh={t:'edit',id:id};draw()}
 function closeSheet(){sh=null;buf='';note='';draw()}
 function pr(){return buf.split('+').map(function(x){return parseInt(x)}).filter(function(n){return n>0})}
 function kp(c){vib();if(c=='<')buf=buf.slice(0,-1);else if(c=='+'){if(buf&&buf.slice(-1)!='+')buf+='+'}else if(buf.length<30)buf+=c;drawSheet()}
-function addParts(a){a=a.filter(function(n){return n>0});if(!a.length||!sh)return;var t=Date.now(),k=sh.k,nt=note.trim();lastIds=[];a.forEach(function(v,i){var e={id:t+i,c:k,a:v,t:t+i,d:null};if(nt)e.n=nt;S.e.push(e);lastIds.push(t+i)});save();var c=cat(k),ids=lastIds.slice();closeSheet();toast(c[1]+' '+c[2]+' '+bn(sum(a))+' ৳ যোগ হয়েছে',function(){S.e=S.e.filter(function(e){return ids.indexOf(e.id)<0});save();draw()});vib(15)}
+function addParts(a){a=a.filter(function(n){return n>0});if(!a.length||!sh)return;var t=Date.now(),k=sh.k,nt=note.trim();lastIds=[];a.forEach(function(v,i){var e={id:t+i,c:k,a:v,t:t+i,d:null};if(nt)e.n=nt;S.e.push(e);lastIds.push(t+i)});save();var c=cat(k),ids=lastIds.slice();closeSheet();toast(c[1]+' '+c[2]+' '+bn(sum(a))+' ৳ যোগ হয়েছে',function(){S.e=S.e.filter(function(e){return ids.indexOf(e.id)<0});S.tomb=(S.tomb||[]).concat(ids.map(String));save();draw()});vib(15)}
 function chips(k){var f={};S.e.forEach(function(e){if(e.c==k)f[e.a]=(f[e.a]||0)+1});var a=Object.keys(f).sort(function(x,y){return f[y]-f[x]}).map(Number).slice(0,5);(Q[k]||DQ).forEach(function(x){if(a.length<5&&a.indexOf(x)<0)a.push(x)});return a}
 function groups(){var g={},ks=[];pend().forEach(function(e){if(!g[e.c]){g[e.c]=[];ks.push(e.c)}g[e.c].push(e)});return{g:g,ks:ks}}
 function row(e){var c=cat(e.c);return'<div class="sw" data-id="'+e.id+'"><div class="swb">মুছুন</div><div class="li" onclick="edit('+e.id+')"><span class="ic sm" style="--c:'+colr(e.c)+'">'+c[1]+'</span><div class="g"><div>'+esc(c[2])+(e.n?' <span class="nt2">· '+esc(e.n)+'</span>':'')+'</div><small>'+ft(e.t)+(e.d?' · তোলা হয়েছে':'')+'</small></div><b>'+bn(e.a)+' ৳</b></div></div>'}
@@ -207,7 +207,7 @@ function settings(){
  else if(dip)ins='<p class="s">হোম স্ক্রিনে আইকন বসিয়ে অ্যাপের মতো খুলুন।</p><button class="big" onclick="inst()">📲 ফোনে ইনস্টল করুন</button>';
  else if(ios)ins='<p class="s">Safari-তে নিচের Share বাটনে চাপুন, তারপর "Add to Home Screen" বেছে নিন।</p>';
  else ins='<p class="s">ব্রাউজারের মেনু (⋮) খুলে "Install app" বা "Add to Home screen" চাপুন।</p>';
- return'<div class="pg">সেটিংস</div><div class="card"><b>ফোনে অ্যাপ</b>'+ins+'</div><div class="card"><b>আমার খাত</b>'+((S.cc||[]).map(function(c){return'<div class="pl"><span>'+c[1]+' '+esc(c[2])+'</span><button class="link" onclick="delCat(\''+c[0]+'\')">মুছুন</button></div>'}).join('')||'<div class="s" style="margin-top:6px">নিজের যোগ করা কোনো খাত নেই। "যোগ" ট্যাবে ＋ নতুন চাপুন।</div>')+'</div><div class="card"><b>ব্যাকআপ</b><p class="s">মোট '+bn(S.e.length)+' টি এন্ট্রি আছে। ফোন বা লিংক বদলালে ডেটা নিয়ে যেতে ব্যবহার করুন।</p><button class="big" style="margin-top:0" onclick="copy(JSON.stringify(S),\'ব্যাকআপ কপি হয়েছে\')">📋 ব্যাকআপ কপি করুন</button></div><div class="card"><b>রিস্টোর</b><p class="s">কপি করা ব্যাকআপ এখানে পেস্ট করুন।</p><textarea id="rt" rows="3"></textarea><button class="btn" style="width:100%;margin-top:8px" onclick="rs()">রিস্টোর করুন</button></div>'}
+ return'<div class="pg">সেটিংস</div><div class="card"><b>ফোনে অ্যাপ</b>'+ins+'</div>'+cloudCard()+'<div class="card"><b>আমার খাত</b>'+((S.cc||[]).map(function(c){return'<div class="pl"><span>'+c[1]+' '+esc(c[2])+'</span><button class="link" onclick="delCat(\''+c[0]+'\')">মুছুন</button></div>'}).join('')||'<div class="s" style="margin-top:6px">নিজের যোগ করা কোনো খাত নেই। "যোগ" ট্যাবে ＋ নতুন চাপুন।</div>')+'</div><div class="card"><b>ব্যাকআপ</b><p class="s">মোট '+bn(S.e.length)+' টি এন্ট্রি আছে। ফোন বা লিংক বদলালে ডেটা নিয়ে যেতে ব্যবহার করুন।</p><button class="big" style="margin-top:0" onclick="copy(JSON.stringify(S),\'ব্যাকআপ কপি হয়েছে\')">📋 ব্যাকআপ কপি করুন</button></div><div class="card"><b>রিস্টোর</b><p class="s">কপি করা ব্যাকআপ এখানে পেস্ট করুন।</p><textarea id="rt" rows="3"></textarea><button class="btn" style="width:100%;margin-top:8px" onclick="rs()">রিস্টোর করুন</button></div>'}
 
 function shAdd(){var k=sh.k,c=cat(k),p=pr();
  return'<div class="grab"></div><div class="shh"><span class="ic sm" style="--c:'+colr(k)+'">'+c[1]+'</span><b>'+esc(c[2])+'</b></div><div class="dp">'+(buf?buf.replace(/\+/g,' + '):'0')+'</div><div class="s ctr">'+(p.length>1?'মোট = '+bn(sum(p))+' ৳':'40+30+50 লিখে একসাথে যোগ করা যায়')+'</div><div class="chs ctr">'+chips(k).map(function(a){return'<button class="ch" onclick="addParts(['+a+'])">'+bn(a)+'</button>'}).join('')+'</div><div class="k">'+['1','2','3','4','5','6','7','8','9','+','0','<'].map(function(x){return'<button onclick="kp(\''+x+'\')">'+(x=='<'?'⌫':x)+'</button>'}).join('')+'</div><input class="nt" placeholder="নোট (ঐচ্ছিক)" maxlength="60" value="'+esc(note)+'" oninput="note=this.value"><button class="big" onclick="addParts(pr())">✓ যোগ করুন'+(p.length?' · '+bn(sum(p))+' ৳':'')+'</button>'}
@@ -226,15 +226,15 @@ function draw(){
  drawSheet();sync()}
 
 function addCat(){var n=(nname||'').trim();if(!n){toast('খাতের নাম লিখুন');return}S.cc.push(['c'+Date.now(),ne,n]);save();closeSheet();toast('নতুন খাত যোগ হয়েছে')}
-function delCat(k){S.cc=S.cc.filter(function(c){return c[0]!=k});save();draw()}
+function delCat(k){S.cc=S.cc.filter(function(c){return c[0]!=k});S.tomb=(S.tomb||[]).concat(['k:'+k]);save();draw()}
 function setBud(k,rm){var v=parseInt(document.getElementById('bi').value);if(rm||!v)delete S.bud[k];else S.bud[k]=v;be=null;save();draw()}
 function setMb(rm){var v=parseInt(document.getElementById('mi').value);S.mb=(rm||!v)?0:v;mbEdit=false;save();draw()}
 function done(k){var n=Date.now();S.e.forEach(function(e){if(!e.d&&e.c==k)e.d=n});S.lc[k]=n;S.last=n;save();vib(15);draw()}
-function delEntry(id){var x=S.e.filter(function(e){return e.id==id})[0];if(!x)return;S.e=S.e.filter(function(e){return e.id!=id});save();sh=null;draw();vib(15);toast('এন্ট্রি মুছে গেছে',function(){S.e.push(x);S.e.sort(function(a,b){return a.t-b.t});save();draw()})}
-function saveEdit(id){var e=S.e.filter(function(x){return x.id==id})[0];if(!e)return;var a=parseInt(document.getElementById('ea').value);if(!(a>0)){toast('টাকার সংখ্যা লিখুন');return}e.a=a;e.c=document.getElementById('ec').value;var n=document.getElementById('en').value.trim();if(n)e.n=n;else delete e.n;save();closeSheet();toast('সেভ হয়েছে')}
+function delEntry(id){var x=S.e.filter(function(e){return e.id==id})[0];if(!x)return;S.e=S.e.filter(function(e){return e.id!=id});S.tomb=(S.tomb||[]).concat([String(id)]);save();sh=null;draw();vib(15);toast('এন্ট্রি মুছে গেছে',function(){S.e.push(x);S.tomb=(S.tomb||[]).filter(function(t){return t!==String(x.id)});S.e.sort(function(a,b){return a.t-b.t});save();draw()})}
+function saveEdit(id){var e=S.e.filter(function(x){return x.id==id})[0];if(!e)return;var a=parseInt(document.getElementById('ea').value);if(!(a>0)){toast('টাকার সংখ্যা লিখুন');return}e.m=Date.now();e.a=a;e.c=document.getElementById('ec').value;var n=document.getElementById('en').value.trim();if(n)e.n=n;else delete e.n;save();closeSheet();toast('সেভ হয়েছে')}
 function cp(k){copy(String(sum(groups().g[k]||[])),'মোট কপি হয়েছে')}
 function cpAll(){var G=groups();copy(G.ks.map(function(k){return cat(k)[2]+': '+sum(G.g[k])}).join('\n'),'সব কপি হয়েছে')}
-function rs(){try{var o=JSON.parse(document.getElementById('rt').value);if(!o||!Array.isArray(o.e))throw 1;S=Object.assign({},DEF,o);save();toast('রিস্টোর হয়েছে');tab(0)}catch(x){toast('ব্যাকআপ ঠিক নেই')}}
+function rs(){try{var o=JSON.parse(document.getElementById('rt').value);if(!o||!Array.isArray(o.e))throw 1;S=Object.assign({},DEF,o);save();pushNow();toast('রিস্টোর হয়েছে');tab(0)}catch(x){toast('ব্যাকআপ ঠিক নেই')}}
 function copy(t,m){function fb(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');toast(m)}catch(x){toast('কপি হয়নি')}document.body.removeChild(a)}
  try{navigator.clipboard.writeText(t).then(function(){toast(m)},fb)}catch(x){fb()}}
 function inst(){if(dip){dip.prompt();dip=null;draw()}}
@@ -246,8 +246,50 @@ M.addEventListener('touchstart',function(ev){tw=ev.target.closest?ev.target.clos
 M.addEventListener('touchmove',function(ev){if(!tw)return;var dx=ev.touches[0].clientX-tx,dy=ev.touches[0].clientY-ty;if(Math.abs(dy)>Math.abs(dx))return;var l=tw.querySelector('.li');tdx=Math.min(0,dx);l.style.transition='none';l.style.transform='translateX('+tdx+'px)'},{passive:true});
 M.addEventListener('touchend',function(){if(!tw)return;var l=tw.querySelector('.li');l.style.transition='';if(tdx<-90){var id=+tw.dataset.id;tw=null;tdx=0;delEntry(id);return}l.style.transform='';tw=null;tdx=0});
 
+
+var cu=null,unsub=null,pushT=null,lastRemote=null,cmsg='',fbOn=false;
+function uniq(a){return a.filter(function(x,i){return a.indexOf(x)==i})}
+function mergeS(a,b){
+ var tomb=uniq((a.tomb||[]).concat(b.tomb||[])),M={};
+ (a.e||[]).concat(b.e||[]).forEach(function(e){var o=M[e.id];if(!o){M[e.id]=e;return}var w=(e.m||0)>(o.m||0)?e:o;M[e.id]=Object.assign({},w,{d:o.d||e.d||null})});
+ var out=Object.keys(M).map(function(k){return M[k]}).filter(function(x){return tomb.indexOf(String(x.id))<0}).sort(function(x,y){return x.t-y.t});
+ var seen={},cc=[];(a.cc||[]).concat(b.cc||[]).forEach(function(c){if(!seen[c[0]]&&tomb.indexOf('k:'+c[0])<0){seen[c[0]]=1;cc.push(c)}});
+ var lc=Object.assign({},b.lc||{});Object.keys(a.lc||{}).forEach(function(k){lc[k]=Math.max(lc[k]||0,a.lc[k])});
+ return{e:out,last:Math.max(a.last||0,b.last||0)||null,lc:lc,sel:a.sel||b.sel||'rick',cc:cc,bud:Object.assign({},b.bud||{},a.bud||{}),mb:a.mb||b.mb||0,tomb:tomb}
+}
+function pushCloud(){if(!cu||!fbOn)return;clearTimeout(pushT);pushT=setTimeout(pushNow,800)}
+function pushNow(){if(!cu||!fbOn)return;var s=JSON.stringify(S);if(s===lastRemote)return;lastRemote=s;var F=window.FB;cmsg='সিঙ্ক হচ্ছে...';
+ F.setDoc(F.doc(F.db,'users',cu.uid),{data:s,updated:Date.now()}).then(function(){cmsg='✓ ক্লাউডে সেভ হয়েছে'},function(){cmsg='সেভ হয়নি। ইন্টারনেট দেখুন'})}
+function stopSync(){if(unsub){unsub();unsub=null}}
+function startSync(){stopSync();var F=window.FB;cmsg='সিঙ্ক হচ্ছে...';
+ unsub=F.onSnapshot(F.doc(F.db,'users',cu.uid),function(snap){
+  var d=snap.exists()?snap.data():null;
+  if(d&&d.data&&d.data!==lastRemote){lastRemote=d.data;var r=null;try{r=JSON.parse(d.data)}catch(x){}
+   if(r&&Array.isArray(r.e)){S=Object.assign({},DEF,mergeS(S,r));try{localStorage.setItem('hisab1',JSON.stringify(S))}catch(x){}}}
+  cmsg='✓ ক্লাউডের সাথে মিলেছে';pushCloud();
+  if(!sh&&view!='all')draw();
+ },function(){cmsg='সিঙ্ক বন্ধ। ইন্টারনেট বা লগইন দেখুন';draw()})}
+function cloudInit(){if(fbOn||!window.FB)return;fbOn=true;var F=window.FB;
+ F.onAuthStateChanged(F.auth,function(u){cu=u?{uid:u.uid,email:u.email||''}:null;if(cu){startSync()}else{stopSync();cmsg=''}draw()});
+ F.getRedirectResult(F.auth).catch(function(){});
+}
+function cloudIn(){if(!fbOn){toast('ইন্টারনেট চালু করে আবার চেষ্টা করুন');return}var F=window.FB,p=new F.GoogleAuthProvider();p.setCustomParameters({prompt:'select_account'});
+ F.signInWithPopup(F.auth,p).catch(function(e){var c=(e&&e.code)||'';if(c=='auth/popup-blocked'||c=='auth/operation-not-supported-in-this-environment'){F.signInWithRedirect(F.auth,p)}else if(c!='auth/popup-closed-by-user'&&c!='auth/cancelled-popup-request'){toast('লগইন হয়নি। আবার চেষ্টা করুন')}})}
+function cloudOut(){if(fbOn)window.FB.signOut(window.FB.auth)}
+function cloudCard(){return'<div class="card"><b>ক্লাউড ব্যাকআপ</b>'+(cu?'<p class="s">লগইন: '+esc(cu.email)+'</p><p class="s">'+esc(cmsg)+'</p><button class="btn" style="width:100%" onclick="cloudOut()">লগআউট</button>':'<p class="s">লগইন করলে ডেটা ক্লাউডে থাকবে। অন্য ফোনেও একই ডেটা পাবেন।</p>'+(fbOn?'<button class="big" style="margin-top:0" onclick="cloudIn()">Google দিয়ে লগইন</button>':'<p class="s">ইন্টারনেট চালু থাকলে লগইনের বাটন আসবে।</p>'))+'</div>'}
+window.addEventListener('fbready',cloudInit);
+cloudInit();
 try{if('serviceWorker' in navigator&&location.protocol.indexOf('http')==0){var had=!!navigator.serviceWorker.controller,rl=0;navigator.serviceWorker.register('sw.js');navigator.serviceWorker.addEventListener('controllerchange',function(){if(had&&!rl&&!sh){rl=1;location.reload()}})}}catch(x){}
 draw();
+</script>
+<script type="module">
+import{initializeApp}from"https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
+import{getAuth,GoogleAuthProvider,signInWithPopup,signInWithRedirect,getRedirectResult,onAuthStateChanged,signOut}from"https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
+import{getFirestore,doc,setDoc,onSnapshot}from"https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
+var app=initializeApp({apiKey:"AIzaSyAdM6UEAq6W78F2M1h8fg9J5P9NYS3YS30",authDomain:"wallet-naeem.firebaseapp.com",projectId:"wallet-naeem",storageBucket:"wallet-naeem.firebasestorage.app",messagingSenderId:"54624082172",appId:"1:54624082172:web:cf9d62490c5345b8ac1f79"});
+var auth=getAuth(app),db=getFirestore(app);
+window.FB={auth:auth,db:db,GoogleAuthProvider:GoogleAuthProvider,signInWithPopup:signInWithPopup,signInWithRedirect:signInWithRedirect,getRedirectResult:getRedirectResult,onAuthStateChanged:onAuthStateChanged,signOut:signOut,doc:doc,setDoc:setDoc,onSnapshot:onSnapshot};
+window.dispatchEvent(new Event('fbready'));
 </script>
 </body>
 </html>
